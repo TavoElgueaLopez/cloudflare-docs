@@ -90,9 +90,9 @@ Here, we've placed a `docId` property in `ctx.props`. The `DocumentApi` class co
 
 ## `exports`
 
-:::note[Compatibility flag required]
+:::note[Compatibility date and flag]
 
-To use `ctx.exports`, you must use [the `enable_ctx_exports` compatibility flag](/workers/configuration/compatibility-flags#enable-ctxexports).
+`ctx.exports` is on by default for Workers with a `compatibility_date` of `2025-11-17` or later. You only need the [`enable_ctx_exports` compatibility flag](/workers/configuration/compatibility-flags/#enable-ctxexports) for earlier dates. Omit `enable_ctx_exports` on `2025-11-17` or later to avoid a redundant-flag warning.
 
 :::
 
